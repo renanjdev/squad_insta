@@ -1,0 +1,67 @@
+{
+  "squad": "rjprojetos",
+  "status": "running",
+  "step": {
+    "current": 2,
+    "total": 10,
+    "label": "select-angle"
+  },
+  "agents": [
+    {
+      "id": "ivan-insights",
+      "name": "Ivan Insights",
+      "icon": "🧠",
+      "status": "done",
+      "deliverTo": null,
+      "desk": { "col": 1, "row": 1 }
+    },
+    {
+      "id": "carlos-carrossel",
+      "name": "Carlos Carrossel",
+      "icon": "📝",
+      "status": "idle",
+      "deliverTo": null,
+      "desk": { "col": 2, "row": 1 }
+    },
+    {
+      "id": "renata-revisao",
+      "name": "Renata Revisão",
+      "icon": "✅",
+      "status": "idle",
+      "deliverTo": null,
+      "desk": { "col": 3, "row": 1 }
+    },
+    {
+      "id": "daniela-design",
+      "name": "Daniela Design",
+      "icon": "🎨",
+      "status": "idle",
+      "deliverTo": null,
+      "desk": { "col": 1, "row": 2 }
+    },
+    {
+      "id": "vitor-visual",
+      "name": "Vítor Visual",
+      "icon": "👁️",
+      "status": "idle",
+      "deliverTo": null,
+      "desk": { "col": 2, "row": 2 }
+    },
+    {
+      "id": "pedro-publicador",
+      "name": "Pedro Publicador",
+      "icon": "📱",
+      "status": "idle",
+      "deliverTo": null,
+      "desk": { "col": 3, "row": 2 }
+    }
+  ],
+  "handoff": {
+    "from": "ivan-insights",
+    "to": null,
+    "message": "Gerou as 5 opções de ângulos e aguarda a decisão no Checkpoint.",
+    "completedAt": "2026-03-18T17:31:00Z"
+  },
+  "startedAt": "2026-03-18T17:31:00Z",
+  "updatedAt": "2026-03-18T17:31:00Z"
+}

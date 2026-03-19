@@ -1,0 +1,32 @@
+steps:
+  - id: generate-angles
+    agent: estrategista
+    task: tasks/generate-angles.md
+  - id: select-angle
+    type: checkpoint
+  - id: create-content
+    agent: copywriter
+    task: tasks/create-instagram-feed.md
+    format: instagram-feed
+  - id: optimize-content
+    agent: copywriter
+    task: tasks/optimize-instagram-feed.md
+    format: instagram-feed
+  - id: review-copy
+    agent: revisor
+    task: tasks/score-content.md
+    on_reject: return_to optimize-content
+  - id: approve-content
+    type: checkpoint
+  - id: design-visuals
+    agent: designer
+    task: tasks/create-visuals.md
+  - id: qa-visual
+    agent: qa_visual
+    task: tasks/verify-design-system.md
+    on_reject: return_to design-visuals
+  - id: final-approval
+    type: checkpoint
+  - id: post-instagram
+    agent: postador
+    task: agents/pedro-publicador/tasks/publish-instagram.md

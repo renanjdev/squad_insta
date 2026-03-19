@@ -1,0 +1,20 @@
+name: RJ Projetos - Instagram Content
+description: "Equipe de Alta Performance para criação de roteiros, carrosséis e posts otimizados para o Instagram da Engenharia Elétrica."
+version: 1.0.0
+investigation:
+  enriched: true
+  profiles_analyzed: 1
+  date: 2026-03-18
+  dir: squads/rjprojetos/_investigations
+skills:
+  - web_search
+  - web_fetch
+  - canva
+  - image-creator
+data:
+  - pipeline/data/research-brief.md
+  - pipeline/data/domain-framework.md
+  - pipeline/data/quality-criteria.md
+  - pipeline/data/output-examples.md
+  - pipeline/data/anti-patterns.md
+  - pipeline/data/tone-of-voice.md

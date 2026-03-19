@@ -1,0 +1,7 @@
+role,name,path,system_prompt
+estrategista,Ivan Insights,./agents/ivan-insights.agent.md,
+copywriter,Carlos Carrossel,./agents/carlos-carrossel.agent.md,
+revisor,Renata Revisao,./agents/renata-revisao.agent.md,
+designer,Daniela Design,./agents/daniela-design.agent.md,
+qa_visual,Vitor Visual,./agents/vitor-visual.agent.md,
+postador,Pedro Publicador,./agents/pedro-publicador.agent.md,
